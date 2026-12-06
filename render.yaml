@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: nonghastly-v1-72
+    runtime: node
+    plan: free
+    branch: "main"
+    buildCommand: "npm install"
+    startCommand: npm start
+    autoDeployTrigger: "off"

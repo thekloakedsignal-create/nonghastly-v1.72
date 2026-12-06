@@ -1,0 +1,12 @@
+{
+  "name": "non-ghastly-chat",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Minimal chat UI for a FastAPI /generate endpoint exposed via a Cloudflare quick tunnel.",
+  "scripts": {
+    "start": "serve -l tcp://0.0.0.0:${PORT:-3000} ."
+  },
+  "dependencies": {
+    "serve": "^14.2.4"
+  }
+}
