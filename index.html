@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>non-ghastly</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="chat">
+    <header class="chat__header">
+      <h1>non-ghastly</h1>
+      <span id="status" class="status">no endpoint set</span>
+    </header>
+    <form id="endpoint-bar" class="endpoint-bar">
+      <input id="endpoint" type="url" placeholder="Paste tunnel URL, e.g. https://words-here.trycloudflare.com" spellcheck="false" autocomplete="off" />
+      <button type="submit" id="save-endpoint">Set</button>
+    </form>
+    <section id="messages" class="messages" aria-live="polite"></section>
+    <form id="composer" class="composer">
+      <textarea id="input" rows="1" placeholder="Say something…" autofocus></textarea>
+      <button type="submit" id="send">Send</button>
+    </form>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
